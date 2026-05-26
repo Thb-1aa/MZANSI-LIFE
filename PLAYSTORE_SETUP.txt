@@ -1,0 +1,16 @@
+
+MZANSI LIFE V28 MONETIZATION SETUP
+
+INCLUDED:
+- Rewarded Ads Structure
+- Interstitial Ads Structure
+- VIP Membership UI
+- Daily Rewards
+- Premium Currency
+- Referral Rewards
+
+NEXT STEP:
+1. Connect Firebase/Supabase
+2. Add Google AdMob IDs
+3. Build Android APK
+4. Publish on Google Play Store
